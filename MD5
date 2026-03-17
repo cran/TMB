@@ -1,6 +1,6 @@
-b7408682c36cf6867cc4815cbe803add *DESCRIPTION
+4b47d9dc4ceb96302fbff9a4aafc167a *DESCRIPTION
 b9d03d6f35333b54381881701b594645 *NAMESPACE
-9ae81b7d2c54723f5283b01c0320f135 *NEWS
+b8c15f300301d79c96c2e2759a4da2cd *NEWS
 58c15404d9bdf7e11fbbfb352bc3175e *R/TMB.R
 95ecf54795d9cef881726f2b39afb8bd *R/abi_table.R
 0a8a19e6bc5dd48d053735256258e36a *R/benchmark.R
@@ -31,8 +31,8 @@ cafc553645337e587a317b2b05a5addf *inst/examples/randomregression.R
 5bfe7e3858e94c1cbdfe82a19e2c56a0 *inst/examples/simple.cpp
 c16463bf03af3da3c2dfc6a78cf1ce16 *inst/include/EigenWarnings/DisableStupidWarnings
 d4f69ae8aa7da50bf3bb09b1fd598731 *inst/include/Rstream.hpp
-22dee6591af458398dd104f09d938cde *inst/include/TMB.hpp
-3d7709456c0ccd4a913261c855aaba12 *inst/include/TMBad/TMBad.cpp
+8f5fabbbcea78f69a33b2fa4d0ca6419 *inst/include/TMB.hpp
+af691aba0d52b53e0d2f25427bd205f9 *inst/include/TMBad/TMBad.cpp
 730cfc0bac445c8ffa389faac13aa211 *inst/include/TMBad/TMBad.hpp
 e6f1b297c8aa6646fc44e14c0a0b4b3a *inst/include/TMBad/ad_blas.hpp
 898cda038a0774aec21d7d95c5e31bca *inst/include/TMBad/checkpoint.hpp
@@ -41,7 +41,7 @@ e49873b2da65af33ff8a5d38994227bc *inst/include/TMBad/compile.hpp
 889fbe96b73f20ad723e890d6f2e686d *inst/include/TMBad/compression.hpp
 811d2099e21213deeed0351b402fa964 *inst/include/TMBad/config.hpp
 b7e2f5f499df6a907df8f06cb03f21fb *inst/include/TMBad/eigen_numtraits.hpp
-1b8f04efc9bc704a9cfd0a8f0ca37ab5 *inst/include/TMBad/global.hpp
+2ff24c6cfe1cb1029eda8930652631a7 *inst/include/TMBad/global.hpp
 65936babab26f175a00da23373229f27 *inst/include/TMBad/graph2dot.hpp
 c8e1f1acf3d45315207e0fd4944a0c5e *inst/include/TMBad/graph_transform.hpp
 46ac1f03ee7eacadc803a60a4294b196 *inst/include/TMBad/integrate.hpp
@@ -53,7 +53,7 @@ c8e1f1acf3d45315207e0fd4944a0c5e *inst/include/TMBad/graph_transform.hpp
 6c3c56ee7abc9018016414b4e73839c1 *inst/include/atomic_macro.hpp
 7b78af51150c2330f3cfaaefd551a243 *inst/include/atomic_math.hpp
 315caa47e8fe25e4053348e4ac2b3b1b *inst/include/checkpoint_macro.hpp
-b444b8eb72198bb8ac9e66754fd10d6b *inst/include/config.hpp
+d0e656b68268fa5c7d406b72e2496d94 *inst/include/config.hpp
 6e2a3b3bc4d28ec135dad5f39089c6be *inst/include/convenience.hpp
 1ae134e358edf735638195edc679baa2 *inst/include/convert.hpp
 23c76f5ff819f106b7b5a3016f6a671a *inst/include/cppad/CMakeLists.txt
@@ -273,7 +273,7 @@ d69dcf21744dca401515265eb37300bb *inst/include/cppad/thread_alloc.hpp
 8082ce868a2fb453e09a23d18a5beb3d *inst/include/cppad/vector.hpp
 6e4cad3bc080c35149c2533771c7b426 *inst/include/distributions_R.hpp
 fb91d053ca670d87de3155c2a53149ab *inst/include/dnorm.hpp
-50c44870a6f9567c4c4b86987bf95da6 *inst/include/dynamic_data.hpp
+354f0616fd880d044bc0d4fc5da17027 *inst/include/dynamic_data.hpp
 71cecf3c88d0a06ce14bdb1c70d94079 *inst/include/expm.hpp
 325cfa2093bb253bc680a62f23b12539 *inst/include/fft.hpp
 523190590bff5841d9ae561aef3c6922 *inst/include/lgamma.hpp
@@ -314,7 +314,7 @@ d5bd4e8231b4d9e9c908d52437e4b963 *inst/include/tiny_ad/tiny_ad/tiny_valarray.hpp
 bed275688206d95b0fd155d5c6b1bc96 *inst/include/tiny_ad/tiny_ad/tiny_vec.hpp
 0a40a6854ee55c83099eae8c54db9831 *inst/include/tiny_ad/tweedie/tweedie.cpp
 65aa74eb2b6c7aea9a23753325879929 *inst/include/tiny_ad/tweedie/tweedie.hpp
-763892898a9b96e5263fde6b6b51d8e1 *inst/include/tmb_core.hpp
+da8a5f26668f429f05c78e5f91ca262a *inst/include/tmb_core.hpp
 a46fde809b02002b302587fc1ff337db *inst/include/tmb_enable_header_only.hpp
 5ad83fb51d885eaf2583324cf8c55e5b *inst/include/tmb_enable_precompile.hpp
 cba5dbd26e532656b13f717613adda93 *inst/include/tmbad_atomic_macro.hpp
@@ -339,7 +339,7 @@ e7be1be77ff4c334771b462114d6b52c *inst/include/tmbutils/tmbutils.hpp
 47fffe15f21dde554416ea62818d8787 *inst/include/tmbutils/tmbutils_extra.hpp
 234f0579fd7f4950be20a74c9ec69095 *inst/include/tmbutils/vector.hpp
 1fd33ea45585479c27b20327ac2256f9 *inst/include/tmbutils/vectorize.hpp
-b205255294ceeaa37ae092ddc19a0e17 *inst/include/toggle_thread_safe_R.hpp
+15818a0b289f5ad5be248b29afdd2d7b *inst/include/toggle_thread_safe_R.hpp
 cac34e6a00e1d301fadd4c4e5f4744d3 *inst/template.cpp
 585ff35e0e23841ed42e02e7a8d97d36 *man/FreeADFun.Rd
 fdbfdb249fd6f51b839f9f7aca5b86d1 *man/GK.Rd
