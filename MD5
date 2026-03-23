@@ -1,7 +1,7 @@
-4b47d9dc4ceb96302fbff9a4aafc167a *DESCRIPTION
+f6e1849ebad7997d5b1e2390ff34417a *DESCRIPTION
 b9d03d6f35333b54381881701b594645 *NAMESPACE
-b8c15f300301d79c96c2e2759a4da2cd *NEWS
-58c15404d9bdf7e11fbbfb352bc3175e *R/TMB.R
+9e418a4927029bae2832b19c9cb6f411 *NEWS
+4517d3644538ef5600886908914e62d0 *R/TMB.R
 95ecf54795d9cef881726f2b39afb8bd *R/abi_table.R
 0a8a19e6bc5dd48d053735256258e36a *R/benchmark.R
 b8cc540513343dbfade07876fe7848b3 *R/checker.R
@@ -12,13 +12,13 @@ b8cc540513343dbfade07876fe7848b3 *R/checker.R
 aa45c5c2da1bda046b923066ae9e4ed5 *R/graph_transform.R
 17042171104125770fd9900126983ecb *R/header_tool.R
 56a1295a4739058af563a19d03bc45d0 *R/normalize.R
-fb0a878093199219ea19505d1ef50395 *R/sdreport.R
+60dc2b3449fd50e7335e998a8d4646b0 *R/sdreport.R
 f0a8e9eeabfb6ba0886e510ffe17b1cf *R/setupRStudio.R
 2d124db373ceaf3988cfd6bd53f0083c *R/tmbprofile.R
 34f335bfe3adb0536565aa747f241ca9 *R/tmbroot.R
 9aaf0db05e1e4f8f6705e21c97a86af7 *R/utils.R
-8fb198e9443ddd5bbcc0ea60142bd5e0 *R/validation.R
-9da441e35d3cd61578f9091b640a85be *R/zzz.R
+6d10fb1d85af1f3af685d5225214ae5e *R/validation.R
+e552b84f10d0a88c08c3fec00fb162a6 *R/zzz.R
 eb282d3bb0c3c979198c80bb8713b2aa *inst/CITATION
 24a129cdf0e26106e1c4f0fa86e1561a *inst/COPYRIGHTS
 be8e72009af7b2c27b1aec05c34c67be *inst/examples/ar1xar1.R
@@ -341,7 +341,7 @@ e7be1be77ff4c334771b462114d6b52c *inst/include/tmbutils/tmbutils.hpp
 1fd33ea45585479c27b20327ac2256f9 *inst/include/tmbutils/vectorize.hpp
 15818a0b289f5ad5be248b29afdd2d7b *inst/include/toggle_thread_safe_R.hpp
 cac34e6a00e1d301fadd4c4e5f4744d3 *inst/template.cpp
-585ff35e0e23841ed42e02e7a8d97d36 *man/FreeADFun.Rd
+2dc13b0585aba80b2912f90f7aee5184 *man/FreeADFun.Rd
 fdbfdb249fd6f51b839f9f7aca5b86d1 *man/GK.Rd
 5e05db54772d2e5a889ed7d96299ccbc *man/MakeADFun.Rd
 c1890fbd90543617a3dd7a37c7a111d8 *man/Rinterface.Rd
@@ -358,7 +358,7 @@ bb279403622341fa8afdaff4020ea725 *man/gdbsource.Rd
 2959d71fedaf6d61053a6af4b966fc4b *man/newton.Rd
 2df5d692b73bc2abbdcef7aa31f2592a *man/newtonOption.Rd
 5d42b2ff227a31661ae04fcddd2ad9b2 *man/normalize.Rd
-f80a1a2c1a57d7e157479d5e22fcc77b *man/oneStepPredict.Rd
+8b91357eed221b03d4ca0b522a4d004f *man/oneStepPredict.Rd
 4314d6fc66468b5dd45cd2b78a7dd7ad *man/openmp.Rd
 c724052dd366049d54bdbdd8e23b12a4 *man/plot.tmbprofile.Rd
 953aeade34f36c16824a8318f494c7f2 *man/precompile.Rd
@@ -366,7 +366,7 @@ c724052dd366049d54bdbdd8e23b12a4 *man/plot.tmbprofile.Rd
 3b5b5c89804a350f22a8633960d1a344 *man/print.sdreport.Rd
 d0fee90577a57ef202a879aed448911e *man/runExample.Rd
 bb9feb042c215118410ac6b97c2d245a *man/runSymbolicAnalysis.Rd
-80399c6f7f069962f9bde3d63e0966bf *man/sdreport.Rd
+4d8e0c560039e4b15cde7da36eccc548 *man/sdreport.Rd
 06b97be5fa5240be0811e120593fbd7f *man/summary.checkConsistency.Rd
 d8a0d3277078f18136a86ebc15ff49b4 *man/summary.sdreport.Rd
 9dd84471758f8d925c18d3744d72e71e *man/template.Rd

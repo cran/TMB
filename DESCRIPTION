@@ -2,8 +2,8 @@ Package: TMB
 Type: Package
 Title: Template Model Builder: A General Random Effect Tool Inspired by
         'ADMB'
-Version: 1.9.20
-Date: 2026-03-17
+Version: 1.9.21
+Date: 2026-03-22
 Authors@R: c(person("Kasper","Kristensen",role=c("aut","cre","cph"),email="kaskr@dtu.dk"),
              person("Brad","Bell",role="cph"),
              person("Hans","Skaug",role="ctb"),
@@ -44,8 +44,8 @@ Depends: R (>= 3.0.0)
 Imports: graphics, methods, stats, utils, Matrix (>= 1.0-12)
 LinkingTo: Matrix, RcppEigen
 Suggests: numDeriv, parallel
-RoxygenNote: 7.2.3
+RoxygenNote: 7.3.3
 NeedsCompilation: yes
-Packaged: 2026-03-17 10:59:36 UTC; kaskr
+Packaged: 2026-03-22 08:58:14 UTC; kaskr
 Repository: CRAN
-Date/Publication: 2026-03-17 16:40:02 UTC
+Date/Publication: 2026-03-23 08:10:02 UTC
