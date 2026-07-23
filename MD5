@@ -1,4 +1,4 @@
-37e0f38fb5f386e0f5f897bdfd956aef *DESCRIPTION
+a74f931a1e8d7cd4e14a41e6c8eb4c2a *DESCRIPTION
 b9d03d6f35333b54381881701b594645 *NAMESPACE
 23eaad9f92ec864f9dbe7076ddd50948 *NEWS
 b1f8834293b3d8764a214a5d4b110037 *R/TMB.R
@@ -375,7 +375,7 @@ d8a0d3277078f18136a86ebc15ff49b4 *man/summary.sdreport.Rd
 360c1a036606f6f1315e478a8e5559ab *man/tmbroot.Rd
 9ae100fdd0b23ebcdaefe1704a0077ff *src/Makevars
 9d60805278b72ef9f60edb396b85b77d *src/external_metis.c
-d4ca046f5b3418a98b53a137beeae5f9 *src/ichol.cpp
+c89baebb57f114843f82955895f30c98 *src/ichol.cpp
 46cf0ebcc156c3a103174425f325f42a *src/init.c
 befc9fe6d7fd47dbd1e1964357f17a0b *src/local_stubs.c
 1a17f5100f394fe70f0b939d535346b5 *src/solve_subset.c
